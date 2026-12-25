@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 [ ! -f env.sh ] || source env.sh
-export MACOSX_DEPLOYMENT_TARGET=14.0
+export MACOSX_DEPLOYMENT_TARGET=15.0
 export COPYFILE_DISABLE=1
 detector="${WHEREZIT_MODELS:-models}/icon_detect_v3.mlpackage"
 [ -d "$detector" ] || { echo "The icon detector is missing. Run ./get-detector.sh first." >&2; exit 1; }

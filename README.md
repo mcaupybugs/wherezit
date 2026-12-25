@@ -10,7 +10,7 @@ Hold the right ⌘ key, ask how to do something in the app you're using, and let
 
 ## Install
 
-You need a Mac with an Apple chip and macOS 14 or later.
+You need a Mac with an Apple chip and macOS 15 or later.
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/mcaupybugs/wherezit/main/install.sh | bash

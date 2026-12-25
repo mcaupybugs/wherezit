@@ -10,7 +10,7 @@ fail() { echo "Wherezit: $1" >&2; exit 1; }
 
 main() {
   [ "$(uname -s)" = Darwin ] || fail "only runs on a Mac."
-  [ "$(sw_vers -productVersion | cut -d. -f1)" -ge 14 ] || fail "needs macOS 14 or later."
+  [ "$(sw_vers -productVersion | cut -d. -f1)" -ge 15 ] || fail "needs macOS 15 or later."
   [ "$(sysctl -n hw.optional.arm64 2>/dev/null)" = 1 ] || fail "needs a Mac with an Apple chip (M1 or later)."
   [ -w "$APPS" ] || fail "no permission to write to $APPS. Use an administrator account."
 

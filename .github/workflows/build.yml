@@ -22,7 +22,7 @@ jobs:
       - run: ./get-detector.sh
       - run: cargo test --release
         env:
-          MACOSX_DEPLOYMENT_TARGET: "14.0"
+          MACOSX_DEPLOYMENT_TARGET: "15.0"
       - run: ./package.sh
       - uses: actions/upload-artifact@v4
         with:
@@ -30,9 +30,9 @@ jobs:
           path: dist/*.tar.gz
 
   # The oldest macOS it promises to run on.
-  oldest:
+  install:
     needs: build
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -55,7 +55,7 @@ jobs:
           WHEREZIT_DETECTOR: /Applications/Wherezit.app/Contents/Resources/icon_detect_v3.mlpackage
 
   release:
-    needs: oldest
+    needs: install
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     permissions:
