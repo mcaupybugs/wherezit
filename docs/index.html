@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wherezit: ask your Mac where the button is</title>
+<meta name="description" content="A free Mac app. Hold a key, ask how to do something in the app you're using, and an arrow lands on the button to click. It runs on your Mac.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wherezit">
+<meta property="og:description" content="Ask how to do something in any Mac app, and an arrow lands on the button to click. Free, and it runs on your Mac.">
+<meta property="og:url" content="https://mcaupybugs.github.io/wherezit/">
+<meta property="og:image" content="https://mcaupybugs.github.io/wherezit/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mcaupybugs.github.io/wherezit/">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="page.js"></script>
+</head>
+<body>
+<header>
+  <a class="name" href="#top"><img src="favicon.svg" alt="" width="28" height="28">Wherezit</a>
+  <nav><a href="#install">Install</a><a href="https://github.com/mcaupybugs/wherezit">GitHub</a></nav>
+</header>
+
+<main id="top">
+  <section class="intro">
+    <h1>Ask your Mac where the button is.</h1>
+    <p>Hold the right ⌘ key, ask how to do something in the app you’re using, and an arrow lands on what to click. It’s a free Mac app, and your screen and voice never leave your computer.</p>
+  </section>
+
+  <section class="try" aria-label="Try a question">
+    <div>
+      <p class="note">Pick a question, then click where the arrow points.</p>
+      <div id="asks"></div>
+      <p id="said" aria-live="polite"></p>
+    </div>
+    <div>
+      <div id="stage"><img src="displays.png" alt="The Displays page of System Settings on a Mac" width="740" height="625"></div>
+      <p class="note">These are screenshots of System Settings with my account name removed. Every arrow is where Wherezit put it when I asked that question, including one it got wrong.</p>
+    </div>
+  </section>
+
+  <section class="split">
+    <h2>It can only point at things that are there</h2>
+    <div>
+      <p>Language models are good at knowing that dark mode lives under Appearance, and bad at saying where on the screen that is. So Wherezit never asks its model for a position.</p>
+      <p>While you talk, it lists what’s on screen: the buttons macOS describes to screen readers, the text it can read, and anything else that looks clickable. The model picks one name from that list, and ordinary code looks up where it is.</p>
+      <p>The list includes what’s inside closed menus, so for “how do I make a new folder?” in Finder it points at File first, then at New Folder once the menu is open.</p>
+    </div>
+  </section>
+
+  <section class="split">
+    <h2>It’s right about five times in six</h2>
+    <div>
+      <p>I wrote 60 questions about System Settings, Finder, VS Code, Chrome and Claude. It got 51 right. On the 22 I kept aside while building it, it got 20 right.</p>
+      <p>When it’s wrong, the arrow lands on the wrong thing. It never clicks for you, so press Escape and ask in different words.</p>
+      <p>On my M2 Mac mini, an answer takes 1 to 2.5 seconds after you let go of the key. The first question about a busy window can take around 10 seconds.</p>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2>Install it</h2>
+    <div class="command"><code>curl -fsSL https://raw.githubusercontent.com/mcaupybugs/wherezit/main/install.sh | bash</code><button type="button">Copy</button></div>
+    <p class="note">Paste this into Terminal. You need a Mac with an Apple chip and macOS 14 or later. When it first opens, Wherezit asks for three permissions and downloads its models, which are 3.2 GB.</p>
+  </section>
+
+  <section class="questions">
+    <h2>Questions</h2>
+    <dl>
+      <div><dt>Does it watch my screen?</dt><dd>It takes one screenshot when you ask, and another after each step. They stay in memory and aren’t saved. Your last session’s questions are kept in a log file on your Mac. The app goes online once, to download its models.</dd></div>
+      <div><dt>Why does it need three permissions?</dt><dd>Microphone is for your question. Screen Recording is for looking at the app in front. Accessibility is for reading button names and menus, and for noticing the right ⌘ key.</dd></div>
+      <div><dt>Which apps does it work in?</dt><dd>It isn’t made for particular apps. It does best where buttons have names or visible text, and it often misses buttons that are only an icon and that the app hasn’t named.</dd></div>
+      <div><dt>Can I type instead?</dt><dd>Yes. Choose Ask from its menu bar icon.</dd></div>
+      <div><dt>How much memory does it use?</dt><dd>About 3 GB while it’s open. I’ve only run it on a Mac with 16 GB.</dd></div>
+      <div><dt>Why is the installer a command?</dt><dd>Signing an app so it opens without a warning costs money every year, and Wherezit is free. The command downloads the app from GitHub, checks that it arrived intact and puts it in Applications. You can <a href="https://github.com/mcaupybugs/wherezit/blob/main/install.sh">read the script</a> first.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p>Wherezit is open source under the MIT licence. Made by <a href="https://mcaupybugs.github.io/">Vishal Yadav</a>, who also made <a href="https://mcaupybugs.github.io/tazyy/">tazyy</a> for voice typing and <a href="https://mcaupybugs.github.io/ThatClip/">ThatClip</a> for searching your videos.</p>
+</footer>
+</body>
+</html>

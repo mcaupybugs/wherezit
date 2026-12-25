@@ -1,0 +1,11 @@
+/target
+/dist
+/out
+/env.sh
+/models
+.DS_Store
+._*
+*.gguf
+*.pt
+*.mlpackage
+*.mlmodelc

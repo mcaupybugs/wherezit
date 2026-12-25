@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key>
+  <string>Wherezit</string>
+  <key>CFBundleIdentifier</key>
+  <string>com.mcaupybugs.wherezit</string>
+  <key>CFBundleExecutable</key>
+  <string>wherezit</string>
+  <key>CFBundleIconFile</key>
+  <string>Wherezit</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>0.1.0</string>
+  <key>LSMinimumSystemVersion</key>
+  <string>14.0</string>
+  <!-- Lives in the menu bar, not the Dock. -->
+  <key>LSUIElement</key>
+  <true/>
+  <!-- Two copies block each other's screenshots. -->
+  <key>LSMultipleInstancesProhibited</key>
+  <true/>
+  <key>NSHighResolutionCapable</key>
+  <true/>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Wherezit listens while you hold right ⌘, to hear your question. Nothing leaves this Mac.</string>
+  <key>NSRemovableVolumesUsageDescription</key>
+  <string>Wherezit reads its models from this disk.</string>
+</dict>
+</plist>

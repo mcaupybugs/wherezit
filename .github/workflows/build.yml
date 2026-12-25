@@ -1,0 +1,73 @@
+name: build
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+    paths-ignore: ["docs/**", "*.md"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Swatinem/rust-cache@v2
+      - run: ./get-detector.sh
+      - run: cargo test --release
+        env:
+          MACOSX_DEPLOYMENT_TARGET: "14.0"
+      - run: ./package.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app
+          path: dist/*.tar.gz
+
+  # The oldest macOS it promises to run on.
+  oldest:
+    needs: build
+    runs-on: macos-14
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/download-artifact@v4
+        with:
+          name: app
+          path: dist
+      - name: Install it
+        run: |
+          (cd dist && shasum -a 256 *.tar.gz > SHA256SUMS)
+          WHEREZIT_RELEASE="file://$PWD/dist" WHEREZIT_NO_OPEN=1 ./install.sh
+      - name: The program and its libraries load
+        run: |
+          /Applications/Wherezit.app/Contents/MacOS/wherezit help 2>&1 | tee help.txt || true
+          grep -q "wherezit ask" help.txt
+      - name: Downloads and the icon detector work
+        run: cargo test --release -- --ignored
+        env:
+          WHEREZIT_DETECTOR: /Applications/Wherezit.app/Contents/Resources/icon_detect_v3.mlpackage
+
+  release:
+    needs: oldest
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: app
+          path: dist
+      - run: |
+          cd dist
+          sha256sum wherezit-* > SHA256SUMS
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --title "Wherezit $GITHUB_REF_NAME" --generate-notes ./*
+        env:
+          GH_TOKEN: ${{ github.token }}

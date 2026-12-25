@@ -1,0 +1,564 @@
+[
+ {
+  "snapshot": "system-settings",
+  "ask": "How do I connect to a new wireless network?",
+  "accept": [
+   "Wi-Fi"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "system-settings",
+  "ask": "Where do I pair my headphones?",
+  "accept": [
+   "Bluetooth"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "system-settings",
+  "ask": "How do I switch to dark mode?",
+  "accept": [
+   "Appearance"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "system-settings",
+  "ask": "Is there a new version of macOS I can install?",
+  "accept": [
+   "Software Update",
+   "General"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "system-settings",
+  "ask": "How do I hide the dock?",
+  "accept": [
+   "Desktop & Dock"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "system-settings",
+  "ask": "How do I see what is filling up my disk?",
+  "accept": [
+   "Storage"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "system-settings",
+  "ask": "Where can I find my saved passwords?",
+  "accept": [
+   "AutoFill & Passwords"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "system-settings",
+  "ask": "How do I change my desktop picture?",
+  "accept": [
+   "Wallpaper"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "system-settings",
+  "ask": "How do I change the screen resolution?",
+  "accept": [
+   "Displays"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "code",
+  "ask": "How do I open a terminal here?",
+  "accept": [
+   "Terminal menu > New Terminal",
+   "View menu > Terminal",
+   "Toggle Panel*"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "code",
+  "ask": "How do I put two files side by side?",
+  "accept": [
+   "Split Editor Right*"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "code",
+  "ask": "How do I hide the file explorer on the left?",
+  "accept": [
+   "Toggle Primary Side Bar*",
+   "View menu > Appearance"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "code",
+  "ask": "How do I change the indentation to 2 spaces?",
+  "accept": [
+   "Spaces: 4"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "code",
+  "ask": "How do I switch git branches?",
+  "accept": [
+   "*(Git) - main*"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "code",
+  "ask": "How do I save all my files?",
+  "accept": [
+   "File menu > Save All"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "code",
+  "ask": "How do I start debugging?",
+  "accept": [
+   "Run menu > Start Debugging"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "code",
+  "ask": "How do I jump to line 200?",
+  "accept": [
+   "Ln 1, Col 1",
+   "Go menu > Go to Line/Column*"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "code",
+  "ask": "How do I change the colour theme?",
+  "accept": [
+   "Manage",
+   "Code menu > Settings*",
+   "Code menu > Preferences*"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "finder",
+  "ask": "How do I make a new folder?",
+  "accept": [
+   "File menu > New Folder"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "finder",
+  "ask": "How do I connect to a server?",
+  "accept": [
+   "Go menu > Connect to Server*"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "finder",
+  "ask": "How do I sort these files by date?",
+  "accept": [
+   "View menu > Sort By",
+   "Date*"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "finder",
+  "ask": "Where are the files I got from the internet?",
+  "accept": [
+   "Downloads",
+   "* Downloads"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "finder",
+  "ask": "How do I send a file to my phone without a cable?",
+  "accept": [
+   "AirDrop",
+   "File menu"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "finder",
+  "ask": "How do I undo what I just did?",
+  "accept": [
+   "Edit menu > Undo*"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "claude",
+  "ask": "How do I talk instead of typing?",
+  "accept": [
+   "Dictate",
+   "Talk to Claude"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "claude",
+  "ask": "How do I use a different model?",
+  "accept": [
+   "Model: *",
+   "Opus*"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "claude",
+  "ask": "How do I open a pull request?",
+  "accept": [
+   "Create PR"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "claude",
+  "ask": "How do I get more room by hiding the left bar?",
+  "accept": [
+   "Hide sidebar",
+   "View menu > *"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "claude",
+  "ask": "How do I attach a file?",
+  "accept": [
+   "Add"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "claude",
+  "ask": "How do I control this session from my phone?",
+  "accept": [
+   "Remote Control"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "google-chrome",
+  "ask": "How do I save this page so I can find it later?",
+  "accept": [
+   "Bookmark this tab",
+   "Bookmarks menu > Bookmark This Tab*"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "google-chrome",
+  "ask": "How do I see the pages I visited yesterday?",
+  "accept": [
+   "History menu > Show Full History*"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "google-chrome",
+  "ask": "How do I open a private window?",
+  "accept": [
+   "File menu > New Incognito Window"
+  ],
+  "held_out": false
+ },
+ {
+  "snapshot": "google-chrome",
+  "ask": "How do I load this page again?",
+  "accept": [
+   "Reload",
+   "View menu > Reload This Page"
+  ],
+  "held_out": true
+ },
+ {
+  "snapshot": "settings-appearance",
+  "ask": "How do I switch to dark mode?",
+  "accept": [
+   "Dark"
+  ],
+  "held_out": false,
+  "clicked": [
+   "Appearance"
+  ]
+ },
+ {
+  "snapshot": "settings-appearance",
+  "ask": "How do I switch to dark mode?",
+  "accept": [
+   "done"
+  ],
+  "held_out": false,
+  "clicked": [
+   "Appearance",
+   "Dark"
+  ]
+ },
+ {
+  "snapshot": "settings-dock",
+  "ask": "How do I hide the dock?",
+  "accept": [
+   "hide and show the Dock",
+   "Automatically"
+  ],
+  "held_out": false,
+  "clicked": [
+   "Desktop & Dock"
+  ]
+ },
+ {
+  "snapshot": "settings-dock",
+  "ask": "How do I hide the dock?",
+  "accept": [
+   "done"
+  ],
+  "held_out": false,
+  "clicked": [
+   "Desktop & Dock",
+   "hide and show the Dock"
+  ]
+ },
+ {
+  "snapshot": "settings-displays",
+  "ask": "How do I make everything on screen bigger?",
+  "accept": [
+   "1600 x 900",
+   "1280 x 720",
+   "960 x 540"
+  ],
+  "held_out": false,
+  "clicked": [
+   "Displays"
+  ]
+ },
+ {
+  "snapshot": "finder",
+  "ask": "How do I make a new folder?",
+  "accept": [
+   "done"
+  ],
+  "held_out": false,
+  "clicked": [
+   "File menu > New Folder"
+  ]
+ },
+ {
+  "snapshot": "google-chrome",
+  "ask": "How do I load this page again?",
+  "accept": [
+   "done"
+  ],
+  "held_out": false,
+  "clicked": [
+   "Reload"
+  ]
+ },
+ {
+  "snapshot": "settings-displays",
+  "ask": "How do I change the refresh rate?",
+  "accept": [
+   "100 Hertz",
+   "Refresh rate"
+  ],
+  "held_out": true,
+  "clicked": [
+   "Displays"
+  ]
+ },
+ {
+  "snapshot": "settings-bluetooth",
+  "ask": "How do I turn off Bluetooth?",
+  "accept": [
+   "done"
+  ],
+  "held_out": true,
+  "clicked": [
+   "Bluetooth",
+   "Bluetooth"
+  ]
+ },
+ {
+  "snapshot": "settings-appearance",
+  "ask": "How do I make the accent colour green?",
+  "accept": [
+   "Green"
+  ],
+  "held_out": true,
+  "clicked": [
+   "Appearance"
+  ]
+ },
+ {
+  "snapshot": "settings-appearance",
+  "ask": "How do I make the accent colour green?",
+  "accept": [
+   "done"
+  ],
+  "held_out": true,
+  "clicked": [
+   "Appearance",
+   "Green"
+  ]
+ },
+ {
+  "snapshot": "code",
+  "ask": "How do I save all my files?",
+  "accept": [
+   "done"
+  ],
+  "held_out": true,
+  "clicked": [
+   "File menu > Save All"
+  ]
+ },
+ {
+  "snapshot": "claude",
+  "ask": "Hey there, where is Docker?",
+  "accept": [
+   "Dock > Docker Desktop"
+  ],
+  "held_out": false,
+  "clicked": []
+ },
+ {
+  "snapshot": "claude",
+  "ask": "Can you locate the Docker desktop for me?",
+  "accept": [
+   "Dock > Docker Desktop"
+  ],
+  "held_out": false,
+  "clicked": []
+ },
+ {
+  "snapshot": "claude",
+  "ask": "No, I want to know how I can switch the chat.",
+  "accept": [
+   "(link)",
+   "Go menu > Previous Session*",
+   "Go menu > Next Session*"
+  ],
+  "held_out": false,
+  "clicked": []
+ },
+ {
+  "snapshot": "claude",
+  "ask": "What about maybe opening up DaVinci Resolve?",
+  "accept": [
+   "Dock > DaVinci Resolve"
+  ],
+  "held_out": false,
+  "clicked": []
+ },
+ {
+  "snapshot": "claude",
+  "ask": "How do I play some music?",
+  "accept": [
+   "Dock > Spotify"
+  ],
+  "held_out": true,
+  "clicked": []
+ },
+ {
+  "snapshot": "system-settings",
+  "ask": "Where is my rubbish bin?",
+  "accept": [
+   "Dock > Bin"
+  ],
+  "held_out": true,
+  "clicked": []
+ },
+ {
+  "snapshot": "finder",
+  "ask": "I want to edit a video.",
+  "accept": [
+   "Dock > DaVinci Resolve"
+  ],
+  "held_out": true,
+  "clicked": []
+ },
+ {
+  "snapshot": "google-chrome",
+  "ask": "How do I check the wifi?",
+  "accept": [
+   "Menu bar icon > Wi*"
+  ],
+  "held_out": true,
+  "clicked": []
+ },
+ {
+  "snapshot": "claude",
+  "ask": "Where is Docker?",
+  "accept": [
+   "done"
+  ],
+  "held_out": false,
+  "clicked": [
+   "Dock > Docker Desktop"
+  ]
+ },
+ {
+  "snapshot": "claude",
+  "ask": "Hey there, where do I click to chat with it",
+  "accept": [
+   "Prompt"
+  ],
+  "held_out": false,
+  "clicked": []
+ },
+ {
+  "snapshot": "claude",
+  "ask": "And what about if I want to text the cloud? Where do I click?",
+  "accept": [
+   "Prompt"
+  ],
+  "held_out": false,
+  "clicked": []
+ },
+ {
+  "snapshot": "claude",
+  "ask": "Where do I click if I have to change the chat?",
+  "accept": [
+   "(link)",
+   "Go menu > Previous Session*",
+   "Go menu > Next Session*"
+  ],
+  "held_out": false,
+  "clicked": []
+ },
+ {
+  "snapshot": "claude",
+  "ask": "How do I go back to an older conversation?",
+  "accept": [
+   "(link)",
+   "Go menu > Previous Session*",
+   "Go menu > Next Session*",
+   "Back"
+  ],
+  "held_out": true,
+  "clicked": []
+ },
+ {
+  "snapshot": "claude",
+  "ask": "Where do I type my message?",
+  "accept": [
+   "Prompt"
+  ],
+  "held_out": true,
+  "clicked": []
+ }
+]
